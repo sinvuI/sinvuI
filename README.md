@@ -2,7 +2,7 @@
 
   <img src="https://file.garden/aWda6_hwaGcNwjuj/IMG_2574.png" width="300" align="center">
 
-<sub> <b> you’re such a pest ♡ </b>
+<sub> <b> you’re such a pest ⌖ </b>
 <a href="https://sinners.atabook.org">𝗌𝗂𝗀𝗇 𝗂𝗇</a>
       <p align="center">
       <sub> <b> I do not int first unless close </b> ・ prone to  <b> being dry</b> </sub> <br>
