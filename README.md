@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://file.garden/aWda6_hwaGcNwjuj/Untitled134_20261122071658.png" width="245" align="center">
+  <img src="https://file.garden/aWda6_hwaGcNwjuj/IMG_2574.png" width="300" align="center">
 
 <sub> <b> closer to me baby, I won’t bite! ♡ </b>
 <a href="https://sinners.atabook.org">𝗌𝗂𝗀𝗇 𝗂𝗇!</a>
